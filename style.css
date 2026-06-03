@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #eef2f7;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input, select {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 8px 12px;
+    background: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* MODE */
+.mode {
+    padding: 10px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    color: white;
+}
+
+.mode.add { background: green; }
+.mode.edit { background: red; }
+
+/* TABLE */
+table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #3498db;
+    color: white;
+    padding: 8px;
+}
+
+td {
+    text-align: center;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
